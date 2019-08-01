@@ -19,6 +19,7 @@ Before running the container we recommend to create new project and specify pres
 Details can be found in Checkmarx documentation by the links:
 * [Create Project](https://checkmarx.atlassian.net/wiki/spaces/KC/pages/589955153/Creating+and+Configuring+a+CxSAST+Project+v8.8.0)
 * [Preset Manager](https://checkmarx.atlassian.net/wiki/spaces/KC/pages/49250315/Preset+Manager)
+* [Predefined Preset](https://checkmarx.atlassian.net/wiki/spaces/KC/pages/1131742701/Predefined+Presets+v8.8.0)
 * [Creating and Managing Projects](https://checkmarx.atlassian.net/wiki/spaces/KC/pages/28606543/Creating+and+Managing+Projects).
 
 ## Reapsaw parameters:
