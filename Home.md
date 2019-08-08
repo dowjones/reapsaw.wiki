@@ -110,7 +110,7 @@ $ docker run --name sast --rm \
 
 ## Reports:
 * JSON report
-```python
+```json
 [
  {
     "Issue Name": <string>,       # Vulnerability name e.g "SQL Injection"
