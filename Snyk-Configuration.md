@@ -120,3 +120,16 @@ $ mvn build
 ```bash
 $ sbt build
 ```
+
+### Python Playbook
+You should specify `lang` as environment variable:
+* `lang`='python'
+
+```js
+$ docker run --name sast --rm -d \
+        -e TASKS="snyk" \
+        -v <PATH_TO_FOLDER_WITH_PROJECT_CODE_AFTER_BUILD>:/code \
+        -e lang='python' \
+        -e SNYK_TOKEN=<SNYK_TOKEN> \
+        sast:latest
+```
