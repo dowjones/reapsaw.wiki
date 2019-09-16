@@ -42,7 +42,7 @@ Now, look in your project folder and see that there is a newly created `sast` fo
 
 2. Build image:
 ```bash
-$ cd sast
+$ cd reapsaw
 $ docker build -t sast:latest .
 ....
  ---> b995eb5d7d1a
