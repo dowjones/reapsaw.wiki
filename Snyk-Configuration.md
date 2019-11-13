@@ -118,7 +118,7 @@ $ mvn build
 ### Scala Playbook
 1. Before scan install application modules:
 ```bash
-$ sbt build
+$ sbt compile
 ```
 
 ### Python Playbook
